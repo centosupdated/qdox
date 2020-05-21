@@ -23,6 +23,7 @@ BuildRequires:  mvn(org.codehaus.mojo:exec-maven-plugin)
 BuildRequires:  mvn(org.sonatype.oss:oss-parent:pom:)
 
 BuildRequires:  byaccj
+BuildRequires:  byaccj-bootstrap
 BuildRequires:  jflex
 
 %description
